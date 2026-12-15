@@ -1,0 +1,1 @@
+In the first week, I will be looking into protein structure and its folding as well as inspecting protein complexes data.
